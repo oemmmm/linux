@@ -1,7 +1,7 @@
 _flavor=${LEKSOS_FLAVOR:-desktop}
-_stable=7.3.7
+_stable=7.3.9
 _stable_rev=1
-_lts=6.18.66
+_lts=6.18.68
 _lts_rev=1
 
 case $_flavor in
